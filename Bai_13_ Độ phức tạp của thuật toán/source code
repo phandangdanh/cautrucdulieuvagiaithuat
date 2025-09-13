@@ -1,0 +1,35 @@
+/******************************************************************************
+
+    - Độ phức tập thuật toán là cách đo lường mức độ tài nguyên mà một thuật toán cần ,
+tỳ theo kích thức dữ liệu dầu vào (n).
+    - Khi Danh viết một thuật toán (ví dụ: duyệt mảng, sắp xếp, tìm kiếm), máy tính 
+sẽ mất thời gian và bộ nhớ để thực hiện.
+    - Có 2 loại chính ta dùng ký hiệu Big-O (O) để mô tả:
+        + Thời gian chạy (Time Complexity): số lần lặp hay thao tác.
+        +Không gian bộ nhớ (Space Complexity): số biến hoặc mảng được tạo thêm. 
+    - Phân tích tính hiệu quả của độ phức tập của thuật toán về mặt thời gian và sử dụng bộ nhớ
+. Độ phức tạp về thời gian thường được quan tâm hơn so với bộ nhớ   
+    - Phân tích độ phức tập thuật toán về mặt thời gian nhầm xác định mối quan hẹ giữ đữ liệu 
+đầu vào  và chi phí thuật hiện thuật toán thông các bước cơ bản như : gán , so sánh , di chuyển
+    - Thuật toán chậy tốt nhất khi nào , Thuật toán chậy xấu nhất khi nào và Thuật toán chậy
+trung bình  nhất khi nào
+| Tên gọi            | Big-O      | Ví dụ trong đời                          | Ví dụ code             | Ghi chú                                  |
+| ------------------ | ---------- | ---------------------------------------- | ---------------------- | ---------------------------------------- |
+| 1 Hằng số            | O(1)       | Mở tủ lấy áo – luôn 1 bước               | `return arr[0];`       | Không lặp, chạy 1 lần duy nhất           |
+| 2 Logarit            | O(log n)   | Gấp giấy làm đôi – mỗi lần gấp chia đôi  | Tìm kiếm nhị phân      | Tăng `n` lên 1024 → chỉ mất \~10 lần lặp |
+| 3 Tuyến tính         | O(n)       | Đi qua từng ngôi nhà 1 lượt              | `for(i=0;i<n;i++)`     | Càng nhiều phần tử, càng nhiều bước      |
+| 4 Tuyến tính logarit | O(n log n) | Mỗi người gấp giấy → kết hợp lại         | Merge sort, Quick sort | Dùng chia để trị                         |
+| 5 Bình phương        | O(n²)      | So sánh từng người với tất cả người khác | 2 vòng for lồng nhau   | Rất tốn thời gian với `n` lớn            |
+| 6 Hàm mũ             | O(2ⁿ)      | Mỗi người chọn: có – không → tổ hợp      | Đệ quy tập con         | Nhanh chóng vượt quá sức máy             |
+| 7 Giai thừa          | O(n!)      | Mỗi người sắp xếp thứ tự khác nhau       | Sinh hoán vị           | Rất tốn – dùng ít thôi                   |
+
+    
+*******************************************************************************/
+#include <stdio.h>
+
+int main()
+{
+    printf("Hello World");
+
+    return 0;
+}
